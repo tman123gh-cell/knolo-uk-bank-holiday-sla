@@ -1,0 +1,203 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "b258efec5952e5dd42269c9289f1ac4734555b662644da0dcc85b3359fe18476",
+    "stateRoot": "sha256-0c53c8d43f674d75a9a58bb216897fd57badf1e6e5634edc0977c7d84535c988"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_16d8c1516f774e7ab618226c",
+    "createdAt": "2026-12-17T14:58:28.360Z",
+    "imageId": "skills",
+    "byteSha256": "b258efec5952e5dd42269c9289f1ac4734555b662644da0dcc85b3359fe18476",
+    "stateRoot": "sha256-0c53c8d43f674d75a9a58bb216897fd57badf1e6e5634edc0977c7d84535c988",
+    "query": "Scotland St Andrew's Day BACS cutoff",
+    "match": "partial",
+    "hitCount": 8,
+    "durationMs": 21,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-0c53c8d43f674d75a9a58bb216897fd57badf1e6e5634edc0977c7d84535c988",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 8,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "scotland",
+              "phrase": false
+            },
+            {
+              "text": "andrew's",
+              "phrase": false
+            },
+            {
+              "text": "day",
+              "phrase": false
+            },
+            {
+              "text": "bacs",
+              "phrase": false
+            },
+            {
+              "text": "cutoff",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-3cb4c713927a3b512e7972805baa59d18ef43353f286485f49071d1fb1a2f373",
+      "hits": [
+        {
+          "objectId": "sha256-82dad98402ec0f6f94329c6810cda9fbfb8e150a6a39dcb5988ddc078342d724",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-15da40cbc08a1254cf5dc4110d9b03af8e75269e29b9a0367509d44d65ada38d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-86acc3fcb608da4a5ba4e5f1068bb5c78093149ae792ad321e51a14b7a252ca5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d3235b6c40f08aab282991db533606c03ca00319d6c49e0f9d02d5bc0d3f038d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-663672a052c05df37fffcef35aad6182472effa92345bd8291c0bd16d6f16833",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9c075e3e63b13352a603a0713cabf615fb93b4b427104dc02e2d0a7d5805046a",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-66556218ae2c6c65618d34e95e5ad5f52014e80a6e7bc928199b4b36cf3a4385",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-8e0a0b26cf6f5ba84dcca727eeff2bde6a36c9973a04eea8cf9b260191baf41a",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-7aef3b6e795582fc01af229991853f4fcd98379562282ac9c5816770c0a46fe5"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-0c53c8d43f674d75a9a58bb216897fd57badf1e6e5634edc0977c7d84535c988",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-3cb4c713927a3b512e7972805baa59d18ef43353f286485f49071d1fb1a2f373",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-82dad98402ec0f6f94329c6810cda9fbfb8e150a6a39dcb5988ddc078342d724",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-15da40cbc08a1254cf5dc4110d9b03af8e75269e29b9a0367509d44d65ada38d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-86acc3fcb608da4a5ba4e5f1068bb5c78093149ae792ad321e51a14b7a252ca5",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-d3235b6c40f08aab282991db533606c03ca00319d6c49e0f9d02d5bc0d3f038d",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-663672a052c05df37fffcef35aad6182472effa92345bd8291c0bd16d6f16833",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-9c075e3e63b13352a603a0713cabf615fb93b4b427104dc02e2d0a7d5805046a",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-66556218ae2c6c65618d34e95e5ad5f52014e80a6e7bc928199b4b36cf3a4385",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-8e0a0b26cf6f5ba84dcca727eeff2bde6a36c9973a04eea8cf9b260191baf41a",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-9c57cf1a9072a9b5debe56a07178055011f6c3dd987cef8d146bf3e0ef977bf5"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-82dad98402ec0f6f94329c6810cda9fbfb8e150a6a39dcb5988ddc078342d724",
+        "start": 0,
+        "end": 794
+      },
+      {
+        "objectId": "sha256-15da40cbc08a1254cf5dc4110d9b03af8e75269e29b9a0367509d44d65ada38d",
+        "start": 0,
+        "end": 307
+      },
+      {
+        "objectId": "sha256-86acc3fcb608da4a5ba4e5f1068bb5c78093149ae792ad321e51a14b7a252ca5",
+        "start": 0,
+        "end": 670
+      },
+      {
+        "objectId": "sha256-d3235b6c40f08aab282991db533606c03ca00319d6c49e0f9d02d5bc0d3f038d",
+        "start": 0,
+        "end": 832
+      },
+      {
+        "objectId": "sha256-663672a052c05df37fffcef35aad6182472effa92345bd8291c0bd16d6f16833",
+        "start": 0,
+        "end": 236
+      },
+      {
+        "objectId": "sha256-9c075e3e63b13352a603a0713cabf615fb93b4b427104dc02e2d0a7d5805046a",
+        "start": 0,
+        "end": 378
+      },
+      {
+        "objectId": "sha256-66556218ae2c6c65618d34e95e5ad5f52014e80a6e7bc928199b4b36cf3a4385",
+        "start": 0,
+        "end": 201
+      },
+      {
+        "objectId": "sha256-8e0a0b26cf6f5ba84dcca727eeff2bde6a36c9973a04eea8cf9b260191baf41a",
+        "start": 0,
+        "end": 242
+      }
+    ]
+  }
+}

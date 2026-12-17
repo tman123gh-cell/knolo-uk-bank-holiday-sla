@@ -1,0 +1,25 @@
+{
+  "output": "C:\\FastCash_Hunters\\knolo-uk-bank-holiday-sla\\.knolo-home\\.knolo\\box",
+  "grokHome": "C:\\FastCash_Hunters\\knolo-uk-bank-holiday-sla\\.knolo-home\\.grok",
+  "agents": [
+    "box"
+  ],
+  "agentId": "publisher",
+  "scopes": {
+    "files": {
+      "roots": []
+    },
+    "skills": {
+      "roots": [
+        "C:\\FastCash_Hunters\\knolo-uk-bank-holiday-sla\\skills",
+        "C:\\FastCash_Hunters\\knolo-uk-bank-holiday-sla\\managed-skills"
+      ]
+    },
+    "memory": {
+      "roots": []
+    },
+    "transcripts": {
+      "roots": []
+    }
+  }
+}
